@@ -1,0 +1,46 @@
+/* Base style for all buttons */
+.calculator-button {
+  border: none;
+  background-color: #e0e0e0;
+  color: #333;
+  font-size: 1.5em;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.1s;
+  box-shadow: 0 4px #c8c8c8;
+}
+
+/* Button pressed state */
+.calculator-button:active {
+  box-shadow: 0 1px #c8c8c8;
+  transform: translateY(3px);
+}
+
+.calculator-button:hover {
+  background-color: #d5d5d5;
+}
+
+/* Arithmetic operator buttons */
+.operator {
+  background-color: #ff9500;
+  color: white;
+  box-shadow: 0 4px #e08b00;
+}
+
+/* Utility buttons (C, +/-, %) */
+.utility {
+  background-color: #a6a6a6;
+  color: white;
+  box-shadow: 0 4px #999999;
+}
+
+/* '0' button spans two columns */
+.calculator-button[value='0'] {
+  grid-column: span 2;
+}
+
+/* Equals button */
+.calculator-button[value='='] {
+  background-color: #1abc9c;
+  box-shadow: 0 4px #18a085;
+}

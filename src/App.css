@@ -1,0 +1,21 @@
+/* Centers the app content and sets max width */
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+/* Optional heading styling */
+h1.app-title {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  color: #333;
+}
+
+/* Optional footer styling */
+.footer-text {
+  margin-top: 20px;
+  font-size: 14px;
+  color: gray;
+}

@@ -1,0 +1,11 @@
+/* Defines the 4-column grid structure for the buttons and display */
+.calculator-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 75px);
+  grid-template-rows: minmax(120px, auto) repeat(5, 65px);
+  gap: 10px;
+  background-color: #333;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}

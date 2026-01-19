@@ -1,0 +1,14 @@
+.calculator-display {
+  grid-column: 1 / -1;
+  background-color: #555;
+  color: white;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  padding: 10px;
+  font-size: 3em;
+  font-family: monospace;
+  border-radius: 8px;
+  overflow: hidden;
+  word-wrap: break-word;
+}
